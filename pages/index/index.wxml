@@ -1,0 +1,7 @@
+<!-- index.wxml -->
+<view class="container">
+  <text class="title">{{message}}</text>
+  <view class="content">
+    <text>这是希望之桥小程序的首页</text>
+  </view>
+</view>

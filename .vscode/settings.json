@@ -1,0 +1,13 @@
+{
+  "files.associations": {
+    "*.wxml": "html",
+    "*.wxss": "css"
+  },
+  "emmet.includeLanguages": {
+    "wxml": "html"
+  },
+  "editor.formatOnSave": true,
+  "editor.tabSize": 2,
+  "editor.insertSpaces": true,
+  "javascript.format.insertSpaceBeforeFunctionParenthesis": false
+}

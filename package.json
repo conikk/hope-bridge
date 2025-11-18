@@ -1,0 +1,46 @@
+{
+  "name": "hope-bridge",
+  "version": "1.0.0",
+  "description": "希望之桥 - 为家庭和康复师之间搭建的桥梁",
+  "main": "app.js",
+  "scripts": {
+    "dev": "miniprogram-ci dev -p ./",
+    "build": "miniprogram-ci build -p ./ -a wxb38ae555b310f9d8",
+    "upload": "miniprogram-ci upload -p ./ -v $npm_package_version -d '上传描述'",
+    "lint": "eslint --ext .ts,.js ./",
+    "type-check": "tsc --noEmit",
+    "lint-fix": "eslint --ext .ts,.js ./ --fix",
+    "prebuild": "npm run type-check && npm run lint",
+    "prepare": "husky install",
+    "husky:init": "npx husky add .husky/pre-commit 'npx lint-staged'"
+  },
+  "keywords": [
+    "miniprogram",
+    "wechat",
+    "hope-bridge"
+  ],
+  "author": "",
+  "license": "MIT",
+  "lint-staged": {
+    "*.{ts,js}": [
+      "eslint --fix",
+      "prettier --write"
+    ],
+    "*.{json,md}": [
+      "prettier --write"
+    ]
+  },
+  "devDependencies": {
+    "@types/node": "^18.0.0",
+    "@types/wechat-miniprogram": "^3.4.7",
+    "@typescript-eslint/eslint-plugin": "^5.62.0",
+    "@typescript-eslint/parser": "^5.62.0",
+    "eslint": "^8.40.0",
+    "eslint-config-prettier": "^8.8.0",
+    "eslint-plugin-prettier": "^4.2.1",
+    "husky": "^8.0.3",
+    "lint-staged": "^13.2.2",
+    "miniprogram-ci": "^1.9.16",
+    "typescript": "^4.9.5"
+  }
+}
